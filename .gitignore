@@ -2,13 +2,10 @@
 .DS_Store
 Thumbs.db
 
-# WordPress core
+# WordPress
 wordpress-*.zip
 wp-config.php
 wp-content/uploads/
-
-# Docker
-docker-compose.yml
 
 # Node / build (if any)
 node_modules/
